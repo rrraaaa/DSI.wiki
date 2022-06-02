@@ -10,4 +10,6 @@ Welcome to the DSI wiki!
 
 
 ## -added adaptive block introduction
+ ### DESKTOP:
+![localhost_8848_ (2)](https://user-images.githubusercontent.com/84230358/171578736-2d49f21f-638b-447e-a05a-68f33031ab1d.png)
 
