@@ -1,5 +1,7 @@
 Welcome to the DSI wiki!
 
+
+***
 # **FIRST COMMIT**
 ## _-added header with adaptive burger menu_
  ### DESKTOP:
@@ -16,3 +18,5 @@ Welcome to the DSI wiki!
 ### MOBILE
 ![localhost_8848_ (3)](https://user-images.githubusercontent.com/84230358/171579379-a1f05a55-a5f5-449c-ae2c-0057b0753ada.png)
 
+
+***
