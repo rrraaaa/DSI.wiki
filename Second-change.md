@@ -1,6 +1,6 @@
 # **SECOND CHANGE**
 ***
-## _added block greetings_
+## _-added block greetings_
 ### **_DESKTOP:_**
 ![localhost_8848_ (4)](https://user-images.githubusercontent.com/84230358/172068403-127252a8-cc3e-4ef6-8b65-9d9cdb0a3b57.png)
 ### **_MOBILE_**
