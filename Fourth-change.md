@@ -1,6 +1,6 @@
 # fourth change of my simple landing to practice adaptive
 ***
-## **_-added subheader(should be subfooter) + header_**
+## **_-added subheader(should be subfooter) + footer_**
 ### **DESKTOP:**
 ![localhost_8848_ (10)](https://user-images.githubusercontent.com/84230358/173135496-455d05a8-b786-402b-99c8-f7cabe43b29c.png)
 ### MOBILE:
